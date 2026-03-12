@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "projectId": "name1-name2-3fc45",
+      "projectNumber": "302576420176",
+      "displayName": "NAME1-NAME2",
+      "name": "projects/name1-name2-3fc45",
+      "resources": {
+        "hostingSite": "name1-name2-3fc45",
+        "realtimeDatabaseInstance": "name1-name2-3fc45-default-rtdb"
+      },
+      "state": "ACTIVE",
+      "etag": "1_2a59513f-1fa1-460c-99f2-9f43b02e99a3"
+    },
+    {
+      "projectId": "name1-name2-fd40f",
+      "projectNumber": "74859402556",
+      "displayName": "name1-name2",
+      "name": "projects/name1-name2-fd40f",
+      "resources": {
+        "hostingSite": "name1-name2-fd40f",
+        "realtimeDatabaseInstance": "name1-name2-fd40f-default-rtdb"
+      },
+      "state": "ACTIVE",
+      "etag": "1_7d64888e-776b-427d-818b-e70abde828d6"
+    }
+  ]
+}
